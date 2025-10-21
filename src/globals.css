@@ -49,6 +49,11 @@
     --sidebar-border: 220 13% 91%;
 
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom colors for the theme */
+    --green-leaf: 122 39% 62%; /* #4CAF50 */
+    --blue-sky: 192 50% 71%; /* #8FD6E1 */
+    --white-clean: 0 0% 100%; /* #FFFFFF */
   }
 
   .dark {
@@ -87,6 +92,11 @@
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom colors for the theme in dark mode (adjust as needed) */
+    --green-leaf: 122 39% 62%;
+    --blue-sky: 192 50% 71%;
+    --white-clean: 0 0% 100%;
   }
 }
 
