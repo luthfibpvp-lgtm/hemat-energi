@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -51,10 +49,6 @@
     --sidebar-border: 220 13% 91%;
 
     --sidebar-ring: 217.2 91.2% 59.8%;
-
-    /* Custom Colors */
-    --green-leaf: 120 45% 30%; /* #4CAF50 */
-    --blue-sky: 195 60% 70%; /* #8FD6E1 */
   }
 
   .dark {
@@ -93,10 +87,6 @@
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
-
-    /* Custom Colors for Dark Mode (adjust if needed, or keep same) */
-    --green-leaf: 120 45% 40%; /* Slightly brighter for dark mode */
-    --blue-sky: 195 60% 60%; /* Slightly darker for dark mode */
   }
 }
 
@@ -106,6 +96,6 @@
   }
 
   body {
-    @apply bg-background text-foreground font-poppins; /* Apply Poppins here */
+    @apply bg-background text-foreground;
   }
 }
