@@ -5,14 +5,13 @@ import FadeIn from '@/components/animations/FadeIn';
 const HeroSection: React.FC = () => {
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-white-clean to-blue-sky/20 text-center p-4">
-      {/* Background Illustration Placeholder */}
-      <div className="absolute inset-0 z-0 opacity-30">
-        <div className="w-full h-full bg-green-leaf/10 flex items-center justify-center">
-          {/* Replace with actual vector illustration of green city, solar panels, wind turbines */}
-          <span className="text-gray-500 text-sm">
-            [Placeholder: Vector illustration of green city, solar panels, wind turbines]
-          </span>
-        </div>
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src="https://images.unsplash.com/photo-1532601224476-15c79f2f7697?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Green city with solar panels and wind turbines"
+          className="w-full h-full object-cover opacity-30"
+        />
       </div>
 
       <FadeIn className="relative z-10 max-w-4xl mx-auto">
